@@ -1,0 +1,56 @@
+# Environment variables (keep .env.example)
+.env
+
+# Logs
+*.log
+
+# Backups
+*.bak
+*.bak.*
+
+# Memory and temporary files
+memory/
+update-check.json
+
+# Credentials and secrets
+credentials/
+openclaw.json
+agents/**/sessions/
+agents/**/qmd/xdg-config/
+devices/paired.json
+devices/pending.json
+identity/device-auth.json
+
+# Node modules
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Browser data (entire directory)
+browser/
+
+# Media files (recordings)
+media/
+
+# Large workspace subdirectories
+workspace/
+workspace-mc-builder/apps/
+workspace-mc-builder/node_modules/
+workspace-mc-builder/logs/
+workspace-mc-builder/memory/
+
+# Debug and cache files
+*.debug.pile
+**/@t@/
+**/xdg-cache/

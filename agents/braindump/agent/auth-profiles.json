@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "profiles": {
+    "anthropic:oauth-anthropic": {
+      "type": "token",
+      "provider": "anthropic",
+      "token": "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"
+    }
+  },
+  "lastGood": {
+    "anthropic": "anthropic:oauth-anthropic"
+  },
+  "usageStats": {
+    "anthropic:oauth-anthropic": {
+      "errorCount": 0,
+      "lastFailureAt": 1770999874742,
+      "lastUsed": 1771077421884
+    }
+  }
+}

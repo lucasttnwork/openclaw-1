@@ -1,0 +1,5 @@
+name: Mission Control Workspace
+private: true
+packages:
+  - 'apps/*'
+  - 'server'
